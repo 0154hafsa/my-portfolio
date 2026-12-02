@@ -5,9 +5,9 @@ export default function ProjectCard({ project, index }) {
   const reduceMotion = useReducedMotion()
 
   const imageFitClass =
-    project.imageFit === 'cover'
-      ? 'w-full h-full object-cover'
-      : 'w-full h-full object-contain p-3 bg-white/80'
+    project.imageFit === 'contain'
+      ? 'w-full h-full object-contain'
+      : 'w-full h-full object-cover object-top'
 
   return (
     <motion.article
@@ -18,10 +18,12 @@ export default function ProjectCard({ project, index }) {
       transition={{ duration: 0.45, delay: index * 0.1 }}
       whileHover={reduceMotion ? undefined : { y: -4 }}
     >
-      <div className={`project-preview ${project.bgColor}`}>
+      <div className="flex items-center justify-between gap-2 px-4 pt-4 pb-2">
         <span className="preview-number">{project.number}</span>
         {project.status && <span className="preview-status">{project.status}</span>}
+      </div>
 
+      <div className={`project-preview ${project.bgColor}`}>
         {project.image && (
           <img
             src={project.image}

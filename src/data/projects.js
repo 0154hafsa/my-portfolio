@@ -15,7 +15,7 @@ export const projects = [
     bgColor: 'bg-[#e9e4ff]',
     image: '/durisha.png',
     imageAlt: 'Durisha Store e-commerce web interface showing product listings and navigation',
-    imageFit: 'contain',
+    imageFit: 'cover',
     repoUrl: 'https://github.com/0154hafsa/durisha-store',
     liveUrl: ''
   },
@@ -35,7 +35,7 @@ export const projects = [
     bgColor: 'bg-[#e3eee9]',
     image: '/dashboard.png',
     imageAlt: 'Creative Dashboard UI displaying structured metrics, cards, and clean data layout',
-    imageFit: 'contain',
+    imageFit: 'cover',
     repoUrl: 'https://github.com/0154hafsa/creative-dashboard',
     liveUrl: ''
   }

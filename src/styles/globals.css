@@ -162,7 +162,7 @@ textarea:focus-visible {
 .hero-section {
   position: relative;
   padding-top: 32px;
-  padding-bottom: 0px
+  padding-bottom: 0px;
 }
 
 .hero-grid {
@@ -438,6 +438,14 @@ textarea:focus-visible {
   grid-column: 1 / -1;
 }
 
+.card-top-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
 .project-preview {
   aspect-ratio: 16 / 9;
   max-height: 290px;
@@ -451,28 +459,21 @@ textarea:focus-visible {
 }
 
 .preview-number {
-  position: absolute;
-  top: 14px;
-  left: 16px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--accent-soft);
+  color: var(--text-primary);
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 11px;
   font-weight: 700;
-  z-index: 2;
 }
 
 .preview-status {
-  position: absolute;
-  top: 14px;
-  right: 16px;
-  background: rgba(32, 30, 39, 0.85);
+  background: var(--bg-dark);
   color: #ffffff;
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 11px;
   font-weight: 600;
-  z-index: 2;
 }
 
 .project-info {
