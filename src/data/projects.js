@@ -13,9 +13,9 @@ export const projects = [
     features: 'Category filtering, live search, responsive product cards, and cart management.',
     tags: ['React', 'JavaScript', 'Tailwind CSS'],
     bgColor: 'bg-[#e9e4ff]',
-    image: '/durisha-store.png',
+    image: '/durisha.png',
     imageAlt: 'Durisha Store e-commerce web interface showing product listings and navigation',
-    imageFit: 'cover',
+    imageFit: 'contain',
     repoUrl: 'https://github.com/0154hafsa/durisha-store',
     liveUrl: ''
   },
@@ -35,8 +35,8 @@ export const projects = [
     bgColor: 'bg-[#e3eee9]',
     image: '/dashboard.png',
     imageAlt: 'Creative Dashboard UI displaying structured metrics, cards, and clean data layout',
-    imageFit: 'cover',
+    imageFit: 'contain',
     repoUrl: 'https://github.com/0154hafsa/creative-dashboard',
     liveUrl: ''
   }
-]
+];
